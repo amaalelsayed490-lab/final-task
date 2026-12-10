@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغة CSS ولمسات الجمال</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>عنوان البحث: لغة CSS ولمسات الجمال</h1>
+        <div class="student-info">
+            <p><strong>اسم الطالبة:</strong> امال السيد عزالرجال ابراهيم علي</p>
+            <p><strong>الرقم الجامعي:</strong> 2502765</p>
+        </div>
+        <button id="welcome-btn" type="button">اضغط للترحيب</button>
+        <p id="welcome-msg" class="welcome-msg" role="status" aria-live="polite" hidden></p>
+    </header>
+
+    <main class="container">
+    <section class="card card-main">
+        <h2>المقدمة</h2>
+    
+        <p>
+            لغة CSS تقوم بتزويد صفحات الويب بالتنسيق والتنظيم وطريقة عرض عناصر HTML
+            (إضافة الألوان - إضافة الخلفيات - المحاذاة - صف عناصر HTML -
+            المؤثرات الحركية - إظهار وإخفاء عناصر HTML).
+        </p>
+    
+        <ul>
+            <li>لغة CSS ليست لغة برمجة وإنما لغة تنسيق.</li>
+            <li>لغة CSS مسؤولة عن المؤثرات الحركية لعناصر HTML.</li>
+            <li>تستخدم لغة CSS جنبًا إلى جنب مع [HTML - SVG - XML].</li>
+        </ul>
+    
+        <p>
+            عندما ندخل على أي موقع إلكتروني نلاحظ أولًا شكله، مثل الألوان والخطوط
+            وطريقة ترتيب الصفحة. ولغة HTML تقوم ببناء الصفحة ووضع المحتوى فيها فقط،
+            مثل العناوين والفقرات والصور والروابط، أما الشكل الجميل للموقع فتصنعه لغة CSS.
+        </p>
+    
+        <p>
+            اسم CSS اختصار لـ Cascading Style Sheets، وتعني أوراق الأنماط المتتالية.
+            وهي لغة تنسيق نستخدمها لتغيير ألوان الصفحة وخطوطها وحجم العناصر والمسافات بينها.
+            وأهميتها أنها تجعل الموقع جذابًا ومريحًا للمستخدم، كما أنها تفصل بين المحتوى
+            والتصميم، فنستطيع تغيير شكل الموقع كله دون تغيير محتواه.
+        </p>
+    </section>
+
+    <section class="card card-main">
+        <h2>عرض الموضوع</h2>
+    </section>
+
+    <section class="card">
+        <h3>أولًا: ما هي لغة CSS ولماذا نحتاجها؟</h3>
+    
+        <p>
+            لو تخيلنا أن صفحة الويب مثل البيت، فإن HTML هي الجدران والغرف، أما CSS فهي
+            الدهان والأثاث والإضاءة التي تجعل البيت جميلًا. فبدون CSS تظهر الصفحة بشكل
+            بسيط جدًا: كتابة سوداء على خلفية بيضاء وكل شيء تحت بعضه.
+        </p>
+    
+        <p>ومن مميزات CSS:</p>
+    
+        <ul>
+            <li>تجعل شكل الموقع جذابًا ومرتبًا.</li>
+            <li>توفر الوقت، لأن ملف تنسيق واحد يمكن استخدامه في عدة صفحات.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h3>ثانيًا: كيف تعمل CSS؟</h3>
+    
+        <p>
+            عندما يعرض المتصفح ملف HTML يقوم بتحميل ملف التنسيقات الخاص بهذا الملف الذي
+            تم الإشارة إليه داخل ملف HTML، ثم يقرأ المتصفح ألوان العناصر وطريقة عرضها،
+            ثم يعرض المتصفح كل عنصر بتنسيقاته.
+        </p>
+    
+        <p><strong>تتم هذه العملية على مراحل، هي:</strong></p>
+    
+        <ol>
+            <li>
+                <strong>Load HTML file:</strong>
+                يحصل المتصفح على مستند HTML من الشبكة أو من ملف محلي أو نسخة مخبأة.
+            </li>
+    
+            <li>
+                <strong>DOM tree:</strong>
+                إنشاء شجرة DOM في ذاكرة الكمبيوتر.
+            </li>
+    
+            <li>
+                <strong>Fetch resources:</strong>
+                يطلب المتصفح الموارد المطلوبة مثل CSS والصور والبرامج، وقد يستخدم نسخًا
+                مخبأة أو يؤجل تحميل بعضها. يمكن أن تتداخل هذه الخطوات.
+            </li>
+    
+            <li>
+                <strong>Parse CSS:</strong>
+                يحلل المتصفح قواعد CSS ويحدد القواعد المطابقة والقيم الناتجة لكل عنصر
+                وفق التتالي والوراثة.
+            </li>
+    
+            <li>
+                <strong>Render tree and layout:</strong>
+                يبني معلومات العرض ويحسب أحجام العناصر ومواضعها قبل الرسم.
+            </li>
+    
+            <li>
+                <strong>Painting:</strong>
+                يظهر العرض المرئي للصفحة على الشاشة (تسمى هذه المرحلة الرسم).
+            </li>
+        </ol>
+    
+        <p dir="ltr">
+            <img src="images/amaal.png" width="635" height="245"
+                 alt="مخطط يوضح مراحل عمل المتصفح: Load HTML ثم Parse HTML ثم Create DOM tree ثم Display، وبالتوازي Load CSS ثم Parse CSS ثم Attach style to DOM nodes">
+        </p>
+    
+        <p>
+            تعمل CSS بأن نختار عنصرًا من الصفحة ثم نكتب له الخصائص التي نريدها.
+            وتتكون القاعدة من ثلاثة أجزاء: المحدد (العنصر الذي نريد تنسيقه)،
+            والخاصية (الشيء الذي نريد تغييره)، والقيمة. مثال على ذلك:
+        </p>
+    
+        <pre dir="ltr">
+    h1 {
+        color: blue;
+        font-size: 30px;
+    }
+        </pre>
+    
+        <p>
+            في هذا المثال اخترنا العنوان h1، وجعلنا لونه أزرق وحجم الخط 30px.
+        </p>
+    
+        <p>
+            ويمكن أن نختار العناصر بثلاث طرق: باسم الوسم مثل p، أو باسم الصنف (class)
+            وتبدأ بنقطة مثل .box، أو بالمعرّف (id) ويبدأ بعلامة # مثل #header.
+        </p>
+    </section>
+
+    <section class="card">
+        <h3>ثالثًا: طرق إضافة CSS للصفحة</h3>
+    
+        <ul>
+            <li>
+                <strong>داخل العنصر نفسه (Inline):</strong>
+                نكتب التنسيق داخل الوسم مباشرة، وتصلح للتعديل السريع فقط.
+            </li>
+    
+            <li>
+                <strong>داخل الصفحة (Internal):</strong>
+                نكتبه داخل الوسم &lt;style&gt; في أعلى الصفحة.
+            </li>
+    
+            <li>
+                <strong>في ملف خارجي (External):</strong>
+                نكتبه في ملف منفصل امتداده .css ثم نربطه بالصفحة، وهذه أفضل طريقة
+                لأنها تنظم العمل.
+            </li>
+        </ul>
+    
+        <pre dir="ltr">
+    &lt;link rel="stylesheet" href="style.css"&gt;
+        </pre>
+    </section>
+
+    <section class="card">
+        <h3>رابعًا: تغيير الألوان</h3>
+    
+        <p>
+            نستخدم الخاصية color لتغيير لون الكتابة، والخاصية background-color لتغيير
+            لون الخلفية. ويمكن كتابة اللون باسمه مثل red، أو بالرمز السداسي مثل #1e9be8،
+            أو بنظام rgb(). مثال:
+        </p>
+    
+        <pre dir="ltr">
+    body {
+        background-color: lightyellow;
+        color: darkblue;
+    }
+        </pre>
+    
+        <p>
+            ويجب اختيار ألوان مريحة للعين ومناسبة لبعضها، ويكون هناك فرق واضح بين لون
+            الكتابة ولون الخلفية حتى يسهل على المستخدم القراءة، فمثلًا الكتابة الصفراء
+            على خلفية بيضاء صعبة القراءة.
+        </p>
+    </section>
+
+    <section class="card">
+        <h3>خامسًا: تغيير الخطوط</h3>
+    
+        <p>
+            تساعدنا CSS في اختيار نوع الخط وحجمه وسمكه ومحاذاته، ومن أهم الخصائص:
+        </p>
+    
+        <ul>
+            <li>font-family لتحديد نوع الخط.</li>
+            <li>font-size لتحديد حجم الخط.</li>
+            <li>font-weight لجعل الخط عاديًا أو سميكًا.</li>
+            <li>text-align لمحاذاة النص (يمين أو وسط أو يسار).</li>
+            <li>line-height للتحكم في المسافة بين الأسطر.</li>
+        </ul>
+    
+        <pre dir="ltr">
+    p {
+        font-family: Arial;
+        font-size: 18px;
+        text-align: center;
+        line-height: 1.6;
+    }
+        </pre>
+    
+        <p>
+            كما يمكننا استخدام خطوط جاهزة من الإنترنت مثل Google Fonts، فنضيف رابط
+            الخط في الصفحة ثم نكتب اسمه في font-family.
+        </p>
+    </section>
+
+    <section class="card">
+        <h3>سادسًا: التصميم والمسافات</h3>
+    
+        <p>
+            تتعامل CSS مع كل عنصر في الصفحة على أنه صندوق (Box Model)، ويتكون من أربعة
+            أجزاء من الداخل إلى الخارج: المحتوى، ثم المسافة الداخلية padding، ثم الحدود
+            border، ثم المسافة الخارجية margin. ومن خلالها نستطيع ترتيب الصفحة وجعلها
+            منظمة وغير مزدحمة. مثال:
+        </p>
+    
+        <pre dir="ltr">
+    .box {
+        width: 300px;
+        padding: 10px;
+        border: 2px solid blue;
+        border-radius: 10px;
+        margin: 15px;
+    }
+        </pre>
+    
+        <p>
+            وفي المثال السابق جعلنا للصندوق حدودًا زرقاء بزوايا مدورة. ولترتيب العناصر
+            بجانب بعضها نستخدم أدوات مثل Flexbox وGrid، وهما تسهلان بناء شكل الصفحة بدل
+            الطرق القديمة.
+        </p>
+    
+        <pre dir="ltr">
+    .container {
+        display: flex;
+        gap: 10px;
+    }
+        </pre>
+    </section>
+
+    <section class="card">
+        <h3>سابعًا: التأثيرات والتفاعل مع المستخدم</h3>
+    
+        <p>
+            تستطيع CSS أيضًا إضافة تأثيرات بسيطة تجعل الصفحة أكثر حياة، مثل تغيير لون
+            الزر عند وضع المؤشر عليه:
+        </p>
+    
+        <pre dir="ltr">
+    button:hover {
+        background-color: orange;
+    }
+        </pre>
+    
+        <p>
+            ويمكن أيضًا استخدام الخاصية transition لجعل التغيير يحدث بشكل ناعم بدل أن
+            يكون مفاجئًا.
+        </p>
+    </section>
+
+    <section class="card">
+        <h3>ثامنًا: التجاوب مع الشاشات المختلفة</h3>
+    
+        <p>
+            يدخل المستخدمون إلى المواقع من الهاتف والحاسوب واللوحي، لذلك يجب أن يظهر
+            الموقع بشكل مناسب على كل الشاشات. وتحقق CSS ذلك بما يسمى Media Queries،
+            وهي قواعد تتغير حسب عرض الشاشة. مثال:
+        </p>
+    
+        <pre dir="ltr">
+    @media (max-width: 600px) {
+        .menu {
+            display: none;
+        }
+    }
+        </pre>
+    
+        <p>
+            معنى هذا الكود أنه إذا كان عرض الشاشة أقل من 600 بكسل، وهو عرض الهاتف
+            غالبًا، فسيتم إخفاء القائمة الجانبية حتى لا تزدحم الصفحة.
+        </p>
+    </section>
+
+    <section class="card">
+        <h3>تاسعًا: مثال بسيط يجمع ما سبق</h3>
+    
+        <p>
+            لو كتبنا في HTML عنوانًا بهذا الشكل <code>&lt;h1 class="title"&gt;</code>
+            ثم نسقناه بهذا الكود:
+        </p>
+    
+        <pre dir="ltr">
+    .title {
+        color: white;
+        background-color: darkblue;
+        font-family: Arial;
+        text-align: center;
+        padding: 15px;
+        border-radius: 8px;
+    }
+        </pre>
+    
+        <p>
+            فسيظهر العنوان بخط أبيض داخل شريط أزرق غامق في منتصف الصفحة بزوايا مدورة،
+            ودون أن نغيّر شيئًا في HTML نفسها. وهذا يوضح كيف أن CSS تغيّر الشكل فقط
+            وتترك المحتوى كما هو.
+        </p>
+    </section>
+
+    <section class="card card-main">
+        <h2>المراجع</h2>
+    
+        <ol>
+            <li>
+                MDN Web Docs - CSS:
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">https://developer.mozilla.org/en-US/docs/Web/CSS</a>
+            </li>
+    
+            <li>
+                W3Schools - CSS Tutorial:
+                <a href="https://www.w3schools.com/css/">https://www.w3schools.com/css/</a>
+            </li>
+    
+            <li>
+                W3C - CSS:
+                <a href="https://www.w3.org/Style/CSS/">https://www.w3.org/Style/CSS/</a>
+            </li>
+    
+            <li>
+                web.dev - Learn CSS:
+                <a href="https://web.dev/learn/css">https://web.dev/learn/css</a>
+            </li>
+        </ol>
+    </section>
+    </main>
+
+
+</body>
+</html>
